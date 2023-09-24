@@ -1,2 +1,1 @@
-
-![Class Diagram](https://github.com/nakshi00/BankON/assets/139807031/02164aea-f3fd-46ab-9e9e-b5e9c36b28c6)
+![Class Diagram](https://github.com/nakshi00/BankON/assets/139807031/1de0b5dc-e803-4835-a79f-1576d0f0567d)
