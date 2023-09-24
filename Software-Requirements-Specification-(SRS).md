@@ -1,0 +1,1 @@
+[CSE327_Software_Requirements_Specification_BankOn.docx](https://github.com/nakshi00/BankON/files/12709272/CSE327_Software_Requirements_Specification_BankOn.docx)
